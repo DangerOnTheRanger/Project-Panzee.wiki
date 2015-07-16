@@ -1,3 +1,17 @@
+# Overview
+
+* Decided to pursue a turn-based strategy game
+* The game's toolchain will be built upon Python 2.7, cocos2d, waf, and PyInstaller, plus potentially Tiled
+
+# Agenda for next meeting
+
+* Brainstorm game mechanics/features
+* Decide on a workflow - how features will be detailed, and who codes what
+* Long-term scheduling
+* Licensing
+
+# Archive
+    
     2015-07-16 13:27:50 <arandom stormtrooper> we about ready? \
 	2015-07-16 13:28:07 <Kermit Alexander II> in a minute, yep
 	2015-07-16 13:28:29 <Gregory Stone> Yea
