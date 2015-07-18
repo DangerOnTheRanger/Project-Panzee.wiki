@@ -6,3 +6,11 @@ Food system
 This could be used in battle or out of battle depending on how we build the game. Each unit will need food to keep healing/recovering movement this could be used to create supply line scenarios or siege tactics. If a unit does not get food then in cant regain health or it will start taking damage.
 
 ***
+
+Unified health/action meter
+
+Each unit has a single meter that depletes whenever the unit moves or performs some other sort of action. Being attacked will also deplete the meter, which regenerates slightly each turn. The unit dies (or could just be incapacitated) when the meter falls to 0.
+
+Other ways to expand on the concept include having two lower thresholds - one for death, one for incapacitation - and having certain units be able to replenish other unit's meters.
+
+***
