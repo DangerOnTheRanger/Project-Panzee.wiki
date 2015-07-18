@@ -14,3 +14,10 @@ Each unit has a single meter that depletes whenever the unit moves or performs s
 Other ways to expand on the concept include having two lower thresholds - one for death, one for incapacitation - and having certain units be able to replenish other unit's meters.
 
 ***
+
+Picking units
+
+Players pick from their own pool of unique units.
+There is an option when selecting units that, will make that unit visible to the other team(s), so that the unit is cheaper. It could also allow the other team(s) to pick it (at regular or reduced price).
+
+
