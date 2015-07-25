@@ -2,4 +2,4 @@
 
 * [[Thursday the 16th|MeetingJul16th]]
 * [[Friday the 17th|MeetingJul17th]]
-* [[Tuesday the 22nd|MeetingJul22nd]]
+* [[Tuesday the 21st|MeetingJul21st]]
