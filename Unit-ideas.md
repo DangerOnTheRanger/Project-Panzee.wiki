@@ -1,0 +1,1 @@
+Separate unit ideas with a horizontal rule, just like with mechanics.
