@@ -56,5 +56,13 @@ notes: can heal/fix Vehicles
 [Vehicles]
 vehicles vary a lot, so generally they must take up multiple tiles and consume some kind of fuel (petrol, uranium, hydrogen, electricity, etc), they can be animals.
 notes: Vehicles have a separate AP (action point bar)
+***
+[Shield]
+Health: Above high
+damage: low 
+sight: low
+movement: slow
+terrain affection: High
+notes: Shield blocking blocks all bullets, but only if the unit is facing toward the bullet (It hits the shield)
 
 
