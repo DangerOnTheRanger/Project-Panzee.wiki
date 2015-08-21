@@ -63,6 +63,6 @@ damage: low
 sight: low
 movement: slow
 terrain affection: High
-notes: Shield blocking blocks all bullets, but only if the unit is facing toward the bullet (It hits the shield)
+notes: Shield blocking blocks all bullets and shrapnel, but only if the unit is facing toward the bullet (It hits the shield). If the unit is hit by some sort of intense light or sound, the unit "Drops" his shield for the rest of the turn, and picks it up at the beginning of the new turn.
 
 
