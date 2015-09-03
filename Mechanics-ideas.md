@@ -21,4 +21,9 @@ Players pick from their own pool of unique units.
 There is an option when selecting units that, will make that unit visible to the other team(s), so that the unit is cheaper. It could also allow the other team(s) to pick it (at regular or reduced price).
 
 ***
+Formations
 
+***
+Defensive, Offensive, or Sprinting stances
+
+***
