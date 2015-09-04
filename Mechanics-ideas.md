@@ -24,6 +24,12 @@ There is an option when selecting units that, will make that unit visible to the
 Formations
 
 ***
-Defensive, Offensive, or Sprinting stances
+Defensive, Offensive, Sprinting, or Sniping stances
+
+***
+Time limits per turn for multiplayer
+
+***
+Training mode for players to test set ups
 
 ***
