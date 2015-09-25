@@ -34,6 +34,11 @@ Time limits per turn for multiplayer
 Training mode for players to test set ups
 
 ***
+Mines:
+
+Anti-Tank single use devices. (expand this)
+
+***
 Terrain:
 
 Oasis: Slowly heals units and provides a slight defense boost.
@@ -44,7 +49,9 @@ Dried Riverbed: acts like a trench to increase defense and will provide a moveme
 
 Broken Wall: provides small arms proof cover from the directions it faces, (can be destroyed by tanks or artillery).
 
-Pit (or Gully): Increased defense and MUCH harder for enemy to spot, but lower movement, range, spotting, and attack (attack decrease turns into an increase at close range if you ambush the enemy).
+Pit (or Gully): Increased defense and MUCH harder for enemy to spot, but lower movement, range, spotting, and attack (attack decrease turns into an increase at close range if you ambush the enemy).A pit can be hazardous, far drop, sharp objects, and they can take up more than one tile. A tank can go over foxholes, but not all pits.
+
+Foxhole: Better than Pit, but needs to be built.
 
 Machine Gun Nest: (might need to spend time building it)
 small arms proof on front and sides,and you can use your machine guns, with all the killing power that implies. You are, of course, immobile, and you will need to take a small amount of time setting up and breaking down your machine gun.
