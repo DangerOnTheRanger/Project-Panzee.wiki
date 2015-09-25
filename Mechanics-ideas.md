@@ -41,3 +41,6 @@ Oasis: Slowly heals units and provides a slight defense boost.
 Dune: increased range of weapons and spotting in all directions, (can be spotted by enemies more easily though),and will take more movement than normal to climb, but less to descend.
 
 Dried Riverbed: acts like a trench to increase defense and will provide a movement boost following it's direction.
+
+Broken Wall: provides small arms proof cover from the directions it faces, (can be destroyed by tanks or artillery)
+Pit (or Gully): Increased defense and MUCH harder for enemy to spot, but lower movement, range, spotting, and attack (attack decrease turns into an increase at close range if you ambush the enemy).
