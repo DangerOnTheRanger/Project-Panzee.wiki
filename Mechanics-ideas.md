@@ -1,6 +1,7 @@
 Mechanics brainstorming goes here. Put a horizontal rule between each different idea.
 
 ***
+!!!SCRAPPED, for archive only!!!
 Food system 
 
 This could be used in battle or out of battle depending on how we build the game. Each unit will need food to keep healing/recovering movement this could be used to create supply line scenarios or siege tactics. If a unit does not get food then in can't regain health or it will start taking damage.
@@ -33,3 +34,8 @@ Time limits per turn for multiplayer
 Training mode for players to test set ups
 
 ***
+Terrain:
+
+Oasis: Slowly heals units and provides a slight defense boost
+Dune: increased range of weapons and spotting in all directions, (can be spotted by enemies more easily though),and will take more movement than normal to climb, but less to descend.
+Dried Riverbed: acts like a trench to increase defense and will provide a movement boost following it's direction.
