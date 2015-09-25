@@ -58,7 +58,7 @@ vehicles vary a lot, so generally they must take up multiple tiles and consume s
 notes: Vehicles have a separate AP (action point bar)
     
 Tanks:
-    Can crush certain enemies/positions.
+    Can crush certain enemies/positions.Tracks can be targeted at close range or by skilled units with sufficient firepower.
 ***
 [Shield]
 Health: Above high
