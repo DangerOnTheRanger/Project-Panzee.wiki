@@ -37,5 +37,6 @@ Training mode for players to test set ups
 Terrain:
 
 Oasis: Slowly heals units and provides a slight defense boost.
+
 Dune: increased range of weapons and spotting in all directions, (can be spotted by enemies more easily though),and will take more movement than normal to climb, but less to descend.
 Dried Riverbed: acts like a trench to increase defense and will provide a movement boost following it's direction.
