@@ -56,6 +56,8 @@ notes: can heal/fix Vehicles
 [Vehicles]
 vehicles vary a lot, so generally they must take up multiple tiles and consume some kind of fuel (petrol, uranium, hydrogen, electricity, etc), they can be animals.
 notes: Vehicles have a separate AP (action point bar)
+    Tanks:
+    Can crush certain enemies/positions.
 ***
 [Shield]
 Health: Above high
