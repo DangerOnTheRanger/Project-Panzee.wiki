@@ -41,6 +41,8 @@ Anti-Tank single use devices. (expand this)
 ***
 Terrain:
 
+Base: Resupplies limited ammo, Heals units faster than the Oasis, defense boost on all sides, and has a sighting tower. (We can balance it in playtesting) 
+
 Oasis: Slowly heals units and provides a slight defense boost.
 
 Dune: increased range of weapons and spotting in all directions, (can be spotted by enemies more easily though),and will take more movement than normal to climb, but less to descend.
