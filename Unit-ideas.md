@@ -3,8 +3,8 @@ Separate unit ideas with a horizontal rule, just like with mechanics.
 ***
 Damage Reduction and Health:
 
-*Armored* units will have the best armor for DR, but will have only slightly better HP/Vitality.
-*Tough* units will have heavy armor for DR, and will have more HP/Vitality to actually take hits.
+*Armored* units will have the best armor for DR, but will have only slightly better HP/Vitality.  
+*Tough* units will have heavy armor for DR, and will have more HP/Vitality to actually take hits.  
 *Beefy* units will not have as heavy armor for DR, but will have the best HP/Vitality for taking hits.
 
 Armor Piercing hits will have the most effect on *Armored* units, but simply unloading on them will not be very effective. *Beefy* units are the opposite, and *Tough* units are in the middle.
