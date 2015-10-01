@@ -1,4 +1,4 @@
-Welcome to the Project-Panzee wiki!
+Welcome to the Project-Panzee wiki!  
 Use the tabs to the right to navigate to the actual content.
 ***
 Last Update: Time-Oct.1,2015   By-Nathan   What-Mechanic & Unit Ideas
