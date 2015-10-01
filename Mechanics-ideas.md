@@ -39,9 +39,15 @@ Mines:
 Anti-Tank single use devices. (expand this)
 
 ***
+Maps:
+
+Randomly generated within certain parameters and ranges. (parameter balance can be playtested and adjusted)
+***
 Terrain:
 
-Base: Resupplies limited ammo, Heals units faster than the Oasis, defense boost on all sides, and has a sighting tower. (We can balance it in playtesting) 
+Base:Always spawns on opposite sides for each team, resupplies limited ammo units, Heals units faster than the Oasis but slightly slower than the Hospital, defense boost on all sides, and has a sighting tower. (We can balance the buffs in playtesting) 
+
+Hospital: Better than the Oasis
 
 Oasis: Slowly heals units and provides a slight defense boost.
 
