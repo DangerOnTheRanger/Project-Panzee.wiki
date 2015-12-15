@@ -74,7 +74,21 @@ damage: low
 sight: low
 movement: slow
 terrain affection: High
-notes: Shield blocking blocks all bullets and shrapnel, but only if the unit is facing toward the bullet (It hits the shield). If the unit is hit by some sort of intense light or sound, the unit "Drops" his shield for the rest of the turn, and picks it up at the beginning of the new turn.
+More: 
+Unit:
+-Small arms protection: Takes reduced dammage.
+-Blast: No resistance.
+-Light: No resistance, intense light can aditionaly make this unit drop it's shield, for a turn. (The shield cannot be picked up by another unit during this time)
+-Heat: No protection, flamable, and cools slowly.
+
+Shield:
+-Projectile protection: Offers complete small projectile protection. The shield can reflect, most of, liquids, but not Napalm or other sticky liquids.
+-Blast: Offers slight protection.
+-Light: Complete protection. It can also reflect it.
+-Shield bash (Maybe): Would hurt the unit in-font of this unit, might also move the unit. This move uses a lot of AP.
+-Heat: No resistance, nonflammable, and cools very slowly. When hot, it burns it's user each turn. 
+-Note: Offers protection for two, In line, (of the opposite direction of the shield's facing direction this includes the tile the shield is presiding in) tiles, from the above afflictions, that are projected in the opposite direction of the shield's facing direction, unless other wise stated.
+
 ***
 Minelayer unit
 He could set mines around the map - colliding with a mine would cause every mine adjacent to it to go off. The mines themselves could be harmlessly destroyed if shot though, and he needs line-of-sight to detonate them.
