@@ -75,5 +75,15 @@ sight: low
 movement: slow
 terrain affection: High
 notes: Shield blocking blocks all bullets and shrapnel, but only if the unit is facing toward the bullet (It hits the shield). If the unit is hit by some sort of intense light or sound, the unit "Drops" his shield for the rest of the turn, and picks it up at the beginning of the new turn.
+***
+Minelayer unit
+He could set mines around the map - colliding with a mine would cause every mine adjacent to it to go off. The mines themselves could be harmlessly destroyed if shot though, and he needs line-of-sight to detonate them.
+Possibly rename “mine” since this unit's explosives are not automatically detonated.
+***
+One-hit kill melee unit
+Armed with a one shot kill weapon that has a range of only one square, possibly additionally armed with a weak ranged weapon. (Gun bow or crossbow)
+***
+Medic Unit
+Squishy dude who increases HP/AP bar. Most likely a 'merc' or draftable unit.
 
 
