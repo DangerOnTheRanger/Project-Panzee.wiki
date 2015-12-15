@@ -14,12 +14,29 @@ Each unit has a single meter that depletes whenever the unit moves or performs s
 
 Other ways to expand on the concept include having two lower thresholds - one for death, one for incapacitation - and having certain units be able to replenish other unit's meters.
 
+Ammo system with mobile restock bases.  Bases could be captured and destructible, that way teams can control more or less bases depending on how the game plays out.
+
 ***
 
 Picking units
 
 Players pick from their own pool of unique units.
 There is an option when selecting units that, will make that unit visible to the other team(s), so that the unit is cheaper. It could also allow the other team(s) to pick it (at regular or reduced price).
+
+***
+Units
+
+Grunt Mid agility Mid sight Mid attack Mid defense
+Scout High agility High sight Low attack Low defense
+Sniper Low agility High sight High attack Low defense
+Gunner Low agility Mid sight High attack High defense|Can't move and shoot.
+Mechanic Mid agility Mid sight Mid attack Mid defense|Can build constructions such as mortars, turrets, etc.
+Riot Unit Mid agility Mid sight Low attack Mid defense|Has a shield and pistol combo.  Can block bullets from one direction and protect units behind him.
+
+***
+Combat
+
+Units can move and shoot at the same time as long as their class weapon allows it.  In the same turn you move your unit then attack once you reach your destination or before you move.  Classes that cannot do this would have to choose between attacking or moving for their turn.
 
 ***
 Formations
