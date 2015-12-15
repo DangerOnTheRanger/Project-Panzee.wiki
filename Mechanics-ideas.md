@@ -1,4 +1,8 @@
-Mechanics brainstorming goes here. Put a horizontal rule between each different idea.
+INSTRUCTIONS: Mechanics brainstorming goes here. Put a horizontal rule between each different idea. Main ideas are in all caps followed by a colon and are all divided with at least one horizontal rule. Sub-ideas have the first letter capitalized, are followed by a colon, and are on their ones separate lines, but without a horizontal rule.
+
+***
+
+SETTING: (post-apocalyptic war-scape)
 
 ***
 !!!SCRAPPED, for archive only!!!
@@ -24,14 +28,9 @@ Players pick from their own pool of unique units.
 There is an option when selecting units that, will make that unit visible to the other team(s), so that the unit is cheaper. It could also allow the other team(s) to pick it (at regular or reduced price).
 
 ***
-Units
+SINGLE PLAYER CAMPAIGN OPTION:
 
-Grunt Mid agility Mid sight Mid attack Mid defense,
-Scout High agility High sight Low attack Low defense,
-Sniper Low agility High sight High attack Low defense,
-Gunner Low agility Mid sight High attack High defense|Can't move and shoot,
-Mechanic Mid agility Mid sight Mid attack Mid defense|Can build constructions such as mortars, turrets, etc.,
-Riot Unit Mid agility Mid sight Low attack Mid defense|Has a shield and pistol combo.  Can block bullets from one direction and protect units behind him.
+Mercenary Storyline: Control the decisions in and out of combat of skilled merc [Insert premade or player given name here] as he fights for survival while trying to save humanity and/or rule humanity [this would be player choice]. [not final idea at all]. (If player character dies mission has to restart.)
 
 ***
 Combat
@@ -80,3 +79,15 @@ Foxhole: Better than Pit, but needs to be built.
 
 Machine Gun Nest: (might need to spend time building it)
 small arms proof on front and sides,and you can use your machine guns, with all the killing power that implies. You are, of course, immobile, and you will need to take a small amount of time setting up and breaking down your machine gun.
+
+***
+
+EVENTS: (periodic and localized so that they can be planned for)
+
+Sandstorm:
+
+Flood:
+
+Earthquake:
+
+***
