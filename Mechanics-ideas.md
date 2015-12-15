@@ -26,11 +26,11 @@ There is an option when selecting units that, will make that unit visible to the
 ***
 Units
 
-Grunt Mid agility Mid sight Mid attack Mid defense
-Scout High agility High sight Low attack Low defense
-Sniper Low agility High sight High attack Low defense
-Gunner Low agility Mid sight High attack High defense|Can't move and shoot.
-Mechanic Mid agility Mid sight Mid attack Mid defense|Can build constructions such as mortars, turrets, etc.
+Grunt Mid agility Mid sight Mid attack Mid defense,
+Scout High agility High sight Low attack Low defense,
+Sniper Low agility High sight High attack Low defense,
+Gunner Low agility Mid sight High attack High defense|Can't move and shoot,
+Mechanic Mid agility Mid sight Mid attack Mid defense|Can build constructions such as mortars, turrets, etc.,
 Riot Unit Mid agility Mid sight Low attack Mid defense|Has a shield and pistol combo.  Can block bullets from one direction and protect units behind him.
 
 ***
