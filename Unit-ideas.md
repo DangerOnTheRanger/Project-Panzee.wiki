@@ -13,14 +13,14 @@ unit types [scout, heavy, sniper, maniac, spy, support, sniper, mechanic, vehicl
 ***
 [Scout]
 fast
-low dammage 
+low damage 
 terrain doesn't affect him much
 High sight
 below average health
 ***
 [Heavy]
 slow 
-high dammage
+high damage
 terrain effects him more
 Low sight
 High health
@@ -76,10 +76,10 @@ movement: slow
 terrain affection: High
 More: 
 Unit:
--Small arms protection: Takes reduced dammage.
+-Small arms protection: Takes reduced damage.
 -Blast: No resistance.
--Light: No resistance, intense light can aditionaly make this unit drop it's shield, for a turn. (The shield cannot be picked up by another unit during this time)
--Heat: No protection, flamable, and cools slowly.
+-Light: No resistance, intense light can additionally make this unit drop it's shield, for a turn. (The shield cannot be picked up by another unit during this time)
+-Heat: No protection, flammable, and cools slowly.
 
 Shield:
 -Projectile protection: Offers complete small projectile protection. The shield can reflect, most of, liquids, but not Napalm or other sticky liquids.
