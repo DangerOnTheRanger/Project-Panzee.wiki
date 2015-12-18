@@ -82,6 +82,12 @@ small arms proof on front and sides,and you can use your machine guns, with all 
 
 ***
 
+Destructible terrain
+
+Certain explosive attacks could damage the terrain in some manner, either changing the terrain type, or altering its topology.
+
+***
+
 EVENTS: (periodic and localized so that they can be planned for)
 
 Sandstorm:
