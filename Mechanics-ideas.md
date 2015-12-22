@@ -38,7 +38,9 @@ Combat
 Units can move and shoot at the same time as long as their class weapon allows it.  In the same turn you move your unit then attack once you reach your destination or before you move.  Classes that cannot do this would have to choose between attacking or moving for their turn.
 
 ***
-Formations
+#Formations: 
+##Simple Grouping:
+Units grouped together for a long enough time would get a temporary HP/AP and attack buff, if a nearby unit(s) dies it gives surviving units nearby a small temporary debuff.
 
 ***
 Defensive, Offensive, Sprinting, or Sniping stances
