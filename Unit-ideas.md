@@ -99,5 +99,11 @@ Armed with a one shot kill weapon that has a range of only one square, possibly 
 ***
 [Medic Unit]  
 Squishy dude who increases HP/AP bar. Most likely a 'merc' or draftable unit.  
-
+***
+[Glider]
+Low attack
+Low speed
+Very high sight
+Mid defense
+Can fly.  Costs AP to do.
 
