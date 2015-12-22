@@ -1,0 +1,1 @@
+INSTRUCTIONS: This is the place where art will be placed if we decide we need to save it somewhere accessible .
