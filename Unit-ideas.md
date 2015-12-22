@@ -94,7 +94,7 @@ Shield:
 He could set mines around the map - colliding with a mine would cause every mine adjacent to it to go off and AoE damage to all enemies in range. The mines themselves could be harmlessly destroyed if shot though, and he needs line-of-sight to detonate them.  
 Possibly rename “mine” since this unit's explosives are not automatically detonated.  
 ***
-[Mine sniffer unit] (a not-yet-voted idea in case we decide mines should be extra hard to see for all but this unit)
+[Mine Sniffer Unit] NOTE: a not-yet-voted idea in case we decide mines should be extra hard to see for all but this unit
 ***
 [One-hit kill melee] unit  
 Armed with a one shot kill weapon that has a range of only one square, possibly additionally armed with a weak ranged weapon. (Gun bow or crossbow)  
