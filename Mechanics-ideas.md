@@ -1,5 +1,5 @@
 #INSTRUCTIONS:
-Mechanics brainstorming goes here. Put a horizontal rule between each different idea. Main ideas are in all caps followed by a colon and are all divided with at least one horizontal rule. Sub-ideas have the first letter capitalized, are followed by a colon, and are on their ones separate lines, but without a horizontal rule.
+Mechanics brainstorming goes here. Put a horizontal rule between each different idea. Main ideas are in the 2nd heading code, (2 number signs) followed by a colon and are all divided with at least one horizontal rule. Sub-ideas are in the 3rd heading code, (3 number signs), are followed by a colon, and are on their own separate lines, but without a horizontal rule.
 
 ***
 
