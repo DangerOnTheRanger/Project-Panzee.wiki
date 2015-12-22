@@ -1,8 +1,10 @@
-#INSTRUCTIONS: Mechanics brainstorming goes here. Put a horizontal rule between each different idea. Main ideas are in all caps followed by a colon and are all divided with at least one horizontal rule. Sub-ideas have the first letter capitalized, are followed by a colon, and are on their ones separate lines, but without a horizontal rule.
+#INSTRUCTIONS:
+Mechanics brainstorming goes here. Put a horizontal rule between each different idea. Main ideas are in all caps followed by a colon and are all divided with at least one horizontal rule. Sub-ideas have the first letter capitalized, are followed by a colon, and are on their ones separate lines, but without a horizontal rule.
 
 ***
 
-##SETTING: (post-apocalyptic war-scape)
+##SETTING:
+(post-apocalyptic war-scape)
 
 ***
 #!!!SCRAPPED, for archive only!!!
@@ -46,7 +48,7 @@ Units grouped together for a long enough time would get a temporary HP/AP and at
 ##Defensive, Offensive, Sprinting, or Sniping stances
 
 ***
-Time limits per turn for multiplayer
+##Time limits per turn for multiplayer
 
 ***
 ##Training mode for players to test set ups
@@ -63,23 +65,32 @@ Randomly generated within certain parameters and ranges. (parameter balance can 
 ***
 ##Terrain:
 
-###Base:Always spawns on opposite sides for each team, resupplies limited ammo units, Heals units faster than the Oasis but slightly slower than the Hospital, defense boost on all sides, and has a sighting tower. (We can balance the buffs in playtesting) 
+###Base:
+Always spawns on opposite sides for each team, resupplies limited ammo units, Heals units faster than the Oasis but slightly slower than the Hospital, defense boost on all sides, and has a sighting tower. (We can balance the buffs in playtesting) 
 
-###Hospital: Better than the Oasis
+###Hospital:
+Better than the Oasis
 
-###Oasis: Slowly heals units and provides a slight defense boost.
+###Oasis:
+Slowly heals units and provides a slight defense boost.
 
-###Dune: increased range of weapons and spotting in all directions, (can be spotted by enemies more easily though),and will take more movement than normal to climb, but less to descend.
+###Dune:
+increased range of weapons and spotting in all directions, (can be spotted by enemies more easily though),and will take more movement than normal to climb, but less to descend.
 
-###Dried Riverbed: acts like a trench to increase defense and will provide a movement boost following it's direction.
+###Dried Riverbed:
+acts like a trench to increase defense and will provide a movement boost following it's direction.
 
-###Broken Wall: provides small arms proof cover from the directions it faces, (can be destroyed by tanks or artillery).
+###Broken Wall:
+provides small arms proof cover from the directions it faces, (can be destroyed by tanks or artillery).
 
-###Pit (or Gully): Increased defense and MUCH harder for enemy to spot, but lower movement, range, spotting, and attack (attack decrease turns into an increase at close range if you ambush the enemy).A pit can be hazardous, far drop, sharp objects, and they can take up more than one tile. A tank can go over foxholes, but not all pits.
+###Pit (or Gully):
+Increased defense and MUCH harder for enemy to spot, but lower movement, range, spotting, and attack (attack decrease turns into an increase at close range if you ambush the enemy).A pit can be hazardous, far drop, sharp objects, and they can take up more than one tile. A tank can go over foxholes, but not all pits.
 
-###Foxhole: Better than Pit, but needs to be built.
+###Foxhole:
+Better than Pit, but needs to be built.
 
-###Machine Gun Nest: (might need to spend time building it)
+###Machine Gun Nest:
+(might need to spend time building it)
 small arms proof on front and sides,and you can use your machine guns, with all the killing power that implies. You are, of course, immobile, and you will need to take a small amount of time setting up and breaking down your machine gun.
 
 ***
