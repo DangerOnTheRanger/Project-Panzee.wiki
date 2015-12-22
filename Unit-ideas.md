@@ -109,3 +109,9 @@ Very high sight
 Mid defense
 Can fly.  Costs AP to do.
 
+***
+***
+***
+Ideas voted "NO" on
+***
+ [Multi crewed vehicles]
