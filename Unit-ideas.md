@@ -102,7 +102,7 @@ Squishy dude who increases HP/AP bar. Most likely a 'merc' or draftable unit.
 ***
 [Glider]
 Low attack
-Low speed
+High speed when flying, low speed when walking
 Very high sight
 Mid defense
 Can fly.  Costs AP to do.
