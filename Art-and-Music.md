@@ -4,11 +4,18 @@ INSTRUCTIONS: This is the place where art and music will be placed if we decide 
 
 Concept art goes here.
 
-###Hallie
+##Hallie
 
-###Katrina
+##Katrina
+###Maniac: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233458451834456178&oid=117441431647806301569
 
-###Naomi
+###Medic: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233458698872267634&oid=117441431647806301569
+
+###Minelayer: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233458985138816754&oid=117441431647806301569
+
+##Naomi
+###Nurse: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233452340312959090&oid=116055213338407833819
+
 ***
 
 Waterflame is a good game music maker who tends to let people use his music for free as long as they give him credits.
