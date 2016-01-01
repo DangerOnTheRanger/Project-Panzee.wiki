@@ -5,6 +5,9 @@ INSTRUCTIONS: This is the place where art and music will be placed if we decide 
 Concept art goes here.
 
 ##Hallie
+###Armored https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6234928750284326962&oid=107548824988526108304
+
+###Dagger https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6234934402199890242&oid=107548824988526108304
 
 ##Katrina
 ###Maniac: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233458451834456178&oid=117441431647806301569
