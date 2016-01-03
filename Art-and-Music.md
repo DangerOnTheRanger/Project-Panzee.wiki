@@ -9,6 +9,8 @@ Concept art goes here.
 
 ###Dagger https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6234934402199890242&oid=107548824988526108304
 
+###Dagger2 https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6235237923424412210&oid=107548824988526108304
+
 ##Katrina
 ###Maniac: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233458451834456178&oid=117441431647806301569
 
