@@ -7,4 +7,4 @@ Dec.22,2015 by Nathan Schubert
 ***
 
 2. Q. What are all the libraries needed for the project?
-A. Looking at cocos2d and pyyaml right now.
+A. Looking at [cocos2d](http://python.cocos2d.org/)and [pyyaml](http://pyyaml.org/) right now.
