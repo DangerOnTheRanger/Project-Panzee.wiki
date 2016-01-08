@@ -18,6 +18,10 @@ Concept art goes here.
 
 ###Minelayer: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233458985138816754&oid=117441431647806301569
 
+###Scout: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6237530140633849650&oid=117441431647806301569
+
+###Sniper: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6237530251820776946&oid=117441431647806301569
+
 ##Naomi
 ###Nurse: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233452340312959090&oid=116055213338407833819
 
