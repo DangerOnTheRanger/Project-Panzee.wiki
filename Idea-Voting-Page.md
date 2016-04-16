@@ -17,6 +17,7 @@ So if someone wants to use 100 and they buy 2 $50 guys the other can buy 50 $2 g
 Grady:yes
 Naomi: yes
 Nathan: yes
+Clayton: yes
 
 ###Merc's Morale:
 ####Descripton:
@@ -25,6 +26,7 @@ Mercs run away if the battle is going poorly. "I'm looking out for myself" kind 
 Grady:yes
 Naomi: yes
 Nathan: yes
+Clayton: yes
 ***
 ##Units:
 
@@ -36,6 +38,7 @@ Grady:yes
 Alex: yes
 Naomi: yes
 Nathan: yes
+Clayton: yes
 ###Camo:
 ####Camo Description:
 Can't be spotted unless he's RUNNING (not creeping) within spotting range, or he is VERY close to an enemy unit.
@@ -44,6 +47,7 @@ Grady: yes
 Alex: yes
 Naomi: yes
 Nathan: yes
+Clayton: yes
 ###Scanner:
 ####Scanner Description:
 On the flip side have  a radar/spotter unit with infrared that can spot the camo unit if he is not behind solid cover.
@@ -52,6 +56,7 @@ Grady: no
 Alex: no
 Naomi: yes
 Nathan: yes
+Clayton: yes
 
 ###Farmers:
 ####Farmers Description:
@@ -64,3 +69,4 @@ Grady: yes
 Alex: yes
 Naomi: yes
 Nathan: yes
+Clayton: yes
