@@ -26,7 +26,7 @@ Concept art goes here.
 
 ##Naomi
 ###Nurse: https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233452340312959090&oid=116055213338407833819
-###Scout(?): https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6233452340312959090&oid=116055213338407833819
+###Scout(?): https://plus.google.com/u/0/photos/albums/ph6kopq5cm29p83o1atosaft2pijuihsn?pid=6274995261211751378&oid=101200111040528000369
 
 ***
 
