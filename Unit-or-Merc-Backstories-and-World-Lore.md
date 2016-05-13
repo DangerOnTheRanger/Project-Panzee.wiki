@@ -1,0 +1,1 @@
+INSTRUCTIONS: This page is for Unit and/or Mercenary backstories or world lore. Please only post those things.
